@@ -1,0 +1,208 @@
+/* ===================================
+   CV Page — cv.css
+   =================================== */
+
+.cv-main {
+  padding-top: calc(var(--nav-height) + 40px);
+  padding-bottom: 80px;
+}
+
+/* Top action bar */
+.cv-actions {
+  max-width: 820px;
+  margin: 0 auto 24px;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.88rem;
+}
+.cv-actions a:first-child {
+  color: var(--color-primary);
+  font-weight: 500;
+  text-decoration: none;
+}
+.cv-actions a:first-child:hover { text-decoration: underline; }
+
+/* CV body — mimics a printed document */
+.cv-body {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 48px 56px;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+  font-family: var(--font-sans);
+}
+
+@media (max-width: 680px) {
+  .cv-body { padding: 28px 20px; }
+  .cv-actions { padding: 0 16px; }
+}
+
+@media print {
+  #navbar, .cv-actions, footer { display: none; }
+  .cv-main { padding-top: 0; }
+  .cv-body { border: none; box-shadow: none; max-width: 100%; padding: 0; }
+  body { background: #fff; }
+  a { color: inherit; }
+}
+
+/* Header */
+.cv-header {
+  text-align: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--color-text);
+}
+.cv-header h1 {
+  font-family: var(--font-serif);
+  font-size: 1.9rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-bottom: 8px;
+}
+.cv-contact-line {
+  font-size: 0.88rem;
+  color: #4b5563;
+  line-height: 1.6;
+}
+.cv-contact-line a { color: var(--color-primary); }
+
+/* Sections */
+.cv-section {
+  margin-bottom: 16px;
+  padding: 0;
+}
+
+.cv-section-title {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text);
+  border-bottom: 1.5px solid var(--color-text);
+  padding-bottom: 4px;
+  margin-bottom: 14px;
+}
+
+.cv-subsection-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 16px 0 8px;
+  font-style: italic;
+}
+
+/* Entries (education, experience) */
+.cv-entry {
+  margin-bottom: 14px;
+}
+.cv-entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.cv-entry-place {
+  font-weight: 600;
+  font-size: 0.93rem;
+}
+.cv-entry-body {
+  padding-left: 16px;
+  margin-top: 4px;
+}
+.cv-entry-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 2px;
+}
+.cv-entry-degree {
+  font-size: 0.91rem;
+  color: var(--color-text);
+}
+.cv-entry-date {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-style: italic;
+}
+.cv-entry-detail {
+  font-size: 0.88rem;
+  color: #4b5563;
+  line-height: 1.6;
+  padding-left: 4px;
+  margin: 1px 0;
+}
+
+/* Publication list */
+.cv-pub-list {
+  padding-left: 20px;
+  margin: 0;
+}
+.cv-pub-list li {
+  font-size: 0.9rem;
+  color: #1f2937;
+  line-height: 1.7;
+  margin-bottom: 10px;
+  padding-left: 4px;
+}
+.cv-pub-list li a {
+  color: var(--color-primary);
+  word-break: break-all;
+}
+
+/* Awards two-column */
+.cv-award-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.cv-award-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: #1f2937;
+  line-height: 1.5;
+}
+.cv-award-row > span:last-child {
+  white-space: nowrap;
+  color: var(--color-muted);
+  font-style: italic;
+  flex-shrink: 0;
+}
+
+/* References grid */
+.cv-ref-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 32px;
+}
+.cv-ref p {
+  font-size: 0.88rem;
+  color: #374151;
+  line-height: 1.55;
+  margin: 0;
+}
+.cv-ref a { color: var(--color-primary); }
+
+@media (max-width: 560px) {
+  .cv-ref-grid { grid-template-columns: 1fr; }
+}
+
+/* Plain text */
+.cv-plain {
+  font-size: 0.9rem;
+  color: #374151;
+  line-height: 1.7;
+}
+.cv-plain a { color: var(--color-primary); }

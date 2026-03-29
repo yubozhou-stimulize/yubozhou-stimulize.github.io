@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yubo Zhou | Academic Homepage</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#about" class="nav-logo">Yubo Zhou</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="https://stimulize.org" target="_blank">Stimulize</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- Hero / About -->
+  <section id="about">
+    <div class="about-hero-bg"></div>
+    <div class="about-container">
+      <div class="about-photo">
+        <img src="assets/photo.jpg" alt="Yubo Zhou" />
+        <div class="about-links">
+          <a href="cv.html" class="btn btn-primary">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>CV
+          </a>
+          <a href="https://scholar.google.com/citations?user=bH6GS_EAAAAJ&hl=en" class="btn btn-outline" target="_blank">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>Google Scholar
+          </a>
+        </div>
+      </div>
+      <div class="about-text">
+        <h1>Yubo Zhou</h1>
+        <p class="title">Ph.D. Candidate · Department of Psychology <span style="color:var(--color-muted);font-weight:400">(exp. Summer 2026)</span></p>
+        <p class="institution">University of Pennsylvania, Philadelphia, PA</p>
+        <p class="bio">
+          I am a Ph.D. candidate in <a href="https://psychology.sas.upenn.edu" target="_blank">Psychology</a> at the
+          University of Pennsylvania,
+          advised by <a href="https://scholar.google.com/citations?user=OZE5-nQAAAAJ&hl=en&oi=ao" target="_blank">Dr. Dolores Albarracín</a>
+          (Social Action Lab). My research asks: <em>How do we understand the attitudes and behaviors
+          of others, and how does this understanding influence our own?</em> I develop theoretical
+          frameworks for <strong>social influence and persuasion</strong>, examining how attitudinal
+          versus behavioral information shapes recipients' inferences and decisions. I complement
+          experimental work with <strong>Bayesian network meta-analysis</strong>, <strong>mouse-tracking</strong>,
+          and <strong>large language models</strong> to build converging, robust evidence.
+        </p>
+        <p class="bio">
+          I am also the founder of <a href="https://stimulize.org" target="_blank"><strong>Stimulize</strong></a>,
+          a web app that enables behavioral scientists to design and launch complex online behavioral
+          experiments without programming.
+        </p>
+        <div class="contact-info">
+          <span>&#9993; yubozhou@sas.upenn.edu</span>
+        </div>
+        <div class="news-ticker-wrap" id="news">
+          <span class="news-ticker-label">News</span>
+          <div class="news-ticker">
+            <div class="news-ticker-track" id="newsTicker">
+              <div class="news-ticker-item">
+                <span class="news-date">In press</span>
+                <span class="news-text">Paper accepted at <em>Scientific Reports</em>: "<a href="https://www.nature.com/articles/s41598-026-44897-4_reference.pdf" target="_blank">The Persuasive Impact of Attitudinal, Behavioral, and Combined Message Statements</a>."</span>
+              </div>
+              <div class="news-ticker-item">
+                <span class="news-date">2026</span>
+                <span class="news-text">Received <strong>Wharton Innovation Fund Boost Award</strong> ($5,000).</span>
+              </div>
+              <div class="news-ticker-item">
+                <span class="news-date">2026</span>
+                <span class="news-text">Poster accepted at <em>SPSP 2026 Annual Convention</em>, Chicago, IL — "I Like vs. I Did: Uncovering the Overlooked Factors Behind Persistent Inconsistencies in Comparisons of Behavioral and Attitudinal Information."</span>
+              </div>
+              <div class="news-ticker-item">
+                <span class="news-date">2025</span>
+                <span class="news-text">Received <strong>Wharton Innovation Fund Implementation Award</strong> ($2,500).</span>
+              </div>
+              <div class="news-ticker-item">
+                <span class="news-date">2025</span>
+                <span class="news-text">Invited talk at <em>Social Psychology Brown Bag</em>, University of Pennsylvania: "Understanding Social Influence in Interpersonal Communication."</span>
+              </div>
+              <div class="news-ticker-item">
+                <span class="news-date">2025</span>
+                <span class="news-text">Chapter published in <em>The Handbook of Personalized Persuasion</em> (Routledge), with Dolores Albarracín.</span>
+              </div>
+            </div>
+          </div>
+          <div class="news-ticker-controls">
+            <button class="ticker-btn" id="tickerPrev" aria-label="Previous">&#8592;</button>
+            <span class="ticker-counter" id="tickerCounter">1 / 6</span>
+            <button class="ticker-btn" id="tickerNext" aria-label="Next">&#8594;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research -->
+  <section id="research">
+    <div class="section-container">
+      <h2 class="section-title">Research</h2>
+      <p class="section-intro">
+        How do we understand the attitudes and behaviors of others — and how does this shape our own?
+        My research builds theory and measures social influence in novel ways, using behavioral experiments,
+        meta-analysis, mouse-tracking, and large language models.
+      </p>
+
+      <div class="research-modules">
+
+        <a href="research/attitudinal-behavioral.html" class="research-module">
+          <div class="rm-header">
+            <span class="rm-num">01</span>
+            <h3 class="rm-title">Attitudinal vs. Behavioral Information in Social Influence</h3>
+            <span class="rm-arrow">&#8594;</span>
+          </div>
+          <p class="rm-summary">
+            Which is more persuasive — knowing someone's evaluation or their action? I synthesize
+            16,000+ reports via Bayesian network meta-analysis and run preregistered experiments to
+            build a process model of how people draw inferences from attitudinal and behavioral cues.
+          </p>
+          <div class="rm-tags">
+            <span>Persuasion</span><span>Meta-Analysis</span><span>Social Norms</span><span>Inference</span>
+          </div>
+        </a>
+
+        <a href="research/moral-cultural.html" class="research-module">
+          <div class="rm-header">
+            <span class="rm-num">02</span>
+            <h3 class="rm-title">Moral &amp; Cultural Perspectives on Behavioral Information</h3>
+            <span class="rm-arrow">&#8594;</span>
+          </div>
+          <p class="rm-summary">
+            The moral quality of others' behavior shapes how we respond to it. I examine how moral
+            evaluation moderates the influence of behavioral information on recipients' decisions,
+            and whether these patterns hold across cultures.
+          </p>
+          <div class="rm-tags">
+            <span>Moral Psychology</span><span>Cross-Cultural</span><span>Mouse-Tracking</span>
+          </div>
+        </a>
+
+        <a href="research/behavioral-interventions.html" class="research-module">
+          <div class="rm-header">
+            <span class="rm-num">03</span>
+            <h3 class="rm-title">Behavioral Interventions &amp; Health Policy</h3>
+            <span class="rm-arrow">&#8594;</span>
+          </div>
+          <p class="rm-summary">
+            I apply insights from social influence to health behavior change, using large-scale
+            meta-analysis and multimodal LLMs to identify what makes health communications effective
+            and to inform evidence-based policy.
+          </p>
+          <div class="rm-tags">
+            <span>Health Behavior</span><span>Interventions</span><span>LLMs</span><span>Policy</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Selected Publications -->
+  <section id="publications">
+    <div class="section-container">
+      <div class="section-title-row">
+        <h2 class="section-title">Selected Publications</h2>
+        <a href="publications.html" class="btn btn-outline btn-sm">View All Publications &#8594;</a>
+      </div>
+
+      <div class="pub-list">
+
+        <div class="pub-item">
+          <div class="pub-details">
+            <p class="pub-title">The Persuasive Impact of Attitudinal, Behavioral, and Combined Message Statements</p>
+            <p class="pub-authors"><strong>Zhou, Y.</strong>, &amp; Albarracín, D.</p>
+            <p class="pub-venue"><em>Scientific Reports</em></p>
+            <div class="pub-links"><span class="tag tag-inpress">In Press</span></div>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <div class="pub-details">
+            <p class="pub-title">The Impact of Behavioral and Attitudinal Information on Others' Behavioral Decisions: A Bayesian Network Meta-Analysis of Experimental Effects</p>
+            <p class="pub-authors"><strong>Zhou, Y.</strong>, Du, W., &amp; Albarracín, D.</p>
+            <p class="pub-venue">Under review</p>
+            <div class="pub-links"><span class="tag tag-review">Under Review</span></div>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <div class="pub-details">
+            <p class="pub-title">Attitudinal and Behavioral Inference in Social Influence: A Process Model of Direct and Indirect Judgments and Decisions</p>
+            <p class="pub-authors"><strong>Zhou, Y.</strong>, &amp; Albarracín, D.</p>
+            <p class="pub-venue">Under review</p>
+            <div class="pub-links"><span class="tag tag-review">Under Review</span></div>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <div class="pub-details">
+            <p class="pub-title">Social Regulation of Human Action</p>
+            <p class="pub-authors">Enisman, M., Seo, M., Smith, M., <strong>Zhou, Y.</strong>, Karney, B. R., &amp; Albarracin, D.</p>
+            <p class="pub-venue"><em>Annual Review of Psychology</em>, Vol. 79</p>
+            <div class="pub-links"><span class="tag tag-inpress">Invited</span></div>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <div class="pub-details">
+            <p class="pub-title">AI-Assisted Adversarial Collaboration Accelerates Resolution of Debate on Minority Salience</p>
+            <p class="pub-authors">Mellers, B., Yuan, L., <strong>Zhou, Y.</strong>, et al.</p>
+            <p class="pub-venue">Revise &amp; Resubmit</p>
+            <div class="pub-links"><span class="tag tag-review">R&amp;R</span></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pub-view-all">
+        <a href="publications.html" class="btn btn-outline">View All Publications &#8594;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="section-container">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <p>I am happy to discuss research ideas, potential collaborations, or answer any questions.</p>
+          <p><strong>Email:</strong> yubozhou@sas.upenn.edu</p>
+          <p>
+            <strong>Office:</strong> Annenberg Public Policy Center<br />
+            University of Pennsylvania<br />
+            202 S 36th St, Philadelphia, PA 19104
+          </p>
+        </div>
+        <div class="contact-social">
+          <a href="https://scholar.google.com/citations?user=bH6GS_EAAAAJ&hl=en" target="_blank" class="social-link">Google Scholar</a>
+          <a href="https://www.linkedin.com" target="_blank" class="social-link">LinkedIn</a>
+          <a href="https://orcid.org/0000-0002-1827-3651" target="_blank" class="social-link">ORCID</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Yubo Zhou &middot; Department of Psychology, University of Pennsylvania &middot; Last updated March 2026.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
